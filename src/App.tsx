@@ -131,7 +131,6 @@ const visions: Vision[] = [
 ]
 
 function App() {
-  const [entered, setEntered] = useState(false)
   const [selectedVision, setSelectedVision] = useState<Vision | null>(null)
   const [menuOpen, setMenuOpen] = useState(false)
 
@@ -139,7 +138,6 @@ function App() {
   const progressWidth = useTransform(scrollYProgress, [0, 1], ['0%', '100%'])
 
   const enterWebsite = () => {
-    setEntered(true)
     setTimeout(() => {
       document.getElementById('journey')?.scrollIntoView({
         behavior: 'smooth',
